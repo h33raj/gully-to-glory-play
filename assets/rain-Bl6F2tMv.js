@@ -1,4 +1,4 @@
-import{j as m,l as s,w as c,v,g as f}from"./three.core-BpTQNTKP.js";function A(l){const i=new Float32Array(8400),r=new Float32Array(1400*2);for(let e=0;e<1400;e++){const n=[Math.random(),Math.random(),Math.random()];i.set([...n,...n],e*6),r[e*2+1]=1}const o=new m;o.setAttribute("position",new s(i,3)),o.setAttribute("aEnd",new s(r,1));const t={uTime:{value:0},uAt:{value:new f},uAmount:{value:0}},a=new c(o,new v({uniforms:t,transparent:!0,depthWrite:!1,vertexShader:`attribute float aEnd; uniform float uTime; uniform vec3 uAt;
+import{j as m,l as s,y as c,v,g as f}from"./three.core-fd0SptuK.js";function A(l){const i=new Float32Array(8400),r=new Float32Array(1400*2);for(let e=0;e<1400;e++){const n=[Math.random(),Math.random(),Math.random()];i.set([...n,...n],e*6),r[e*2+1]=1}const o=new m;o.setAttribute("position",new s(i,3)),o.setAttribute("aEnd",new s(r,1));const t={uTime:{value:0},uAt:{value:new f},uAmount:{value:0}},a=new c(o,new v({uniforms:t,transparent:!0,depthWrite:!1,vertexShader:`attribute float aEnd; uniform float uTime; uniform vec3 uAt;
         void main() {
           vec3 size = vec3(44.0, 18.0, 44.0);
           vec3 p = position * size;
